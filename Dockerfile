@@ -15,7 +15,7 @@ RUN pip3 install --no-cache-dir --upgrade pip \
 # Copy Lambda handler code
 COPY ./partition_submit/ "${LAMBDA_TASK_ROOT}/"
 
-LABEL version="0.2" \
+LABEL version="0.3" \
       description="Containerized Generate: Partition & Submit"
 
 CMD [ "partition_and_submit.event_handler" ]
